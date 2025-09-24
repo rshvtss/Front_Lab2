@@ -1,0 +1,96 @@
+body {
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+.lab-table {
+  width: 95%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.lab-table td {
+  border: 2px solid #222;
+  padding: 14px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+  min-height: 48px;
+}
+
+.row1 td {
+  background-color: #188f8f;
+  color: #ffffff;
+}
+.row1:hover td {
+  background-color: #f5f518;
+  color: #000000;
+}
+
+.row2 td {
+  background-color: #f5f518;
+  color: #000000;
+}
+.row2:hover td {
+  background-color: #188f8f;
+  color: #ffffff;
+}
+
+.big {
+  font-weight: 600;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.7;
+  border-radius: 15px;
+  border: 2px solid black;
+}
+
+.orange {
+  background-color: orange;
+}
+.red {
+  background-color: darkred;
+}
+
+.position {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin: 40px auto;
+  border: 2px solid black;
+}
+.position .orange {
+  top: 40px;
+  left: 40px;
+}
+.position .red {
+  top: 80px;
+  left: 100px;
+}
+
+.transform {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin: 40px auto;
+  border: 2px solid black;
+}
+.transform .orange {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+.transform .red {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+.transform .moved {
+  transform: translate(60px, 40px);
+}
